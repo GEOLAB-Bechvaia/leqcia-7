@@ -1,0 +1,177 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+h1 {
+	font-size: 40px;
+	color: #2d2d2d;
+	text-decoration: underline;
+	transition: color 4s, font-size 4s;
+}
+
+h1:hover {
+	font-size: 60px;
+	color: gold;
+	transition: color 4s, font-size 4s;
+}
+
+.owl {
+	margin-right: 200px;
+	width: 400px;
+	height: 300px;
+	object-fit: cover;
+	transition: 1s;
+}
+
+.owl:hover{
+	transform: scale(2.0, 1);
+	transition: 1s;
+	margin-left: 200px;
+}
+
+.photo {
+	position: relative;
+	width: 600px;
+	height: 350px;
+	border: 2px solid green;
+	background-color: gold;
+	background-image: url(./../Images/owl.jpg);
+	background-position: top;
+	transform: translate(30px, 30px);
+}
+
+.photo > h1 {
+	position: absolute;
+	margin: 50px;
+	animation-name: move;
+	animation-duration: 4s;
+	animation-iteration-count: infinite;
+}
+
+h1 {
+	display: inline-block;
+	transform: rotate(1.7rad);
+}
+
+#owl-2 {
+	width: 300px;
+	height: 300px;
+	object-fit: cover;
+}
+
+#test {
+	width: 100px;
+	height: 100px;
+	background-color: green;
+}
+
+/*.parent:hover {
+	transform: scale(1.1, 1);
+}*/
+
+p {
+	animation-name: animacia;
+	animation-duration: 2s;
+	animation-iteration-count: infinite;
+	animation-delay: 3s;
+
+}
+
+@keyframes animacia {
+	from {;
+		font-size: 10px;
+	}
+	to {
+		font-size: 40px;
+	}
+}
+
+h4 {
+	font-size: 10px;
+	animation-name: animacia2;
+	animation-duration: 4s;
+	animation-iteration-count: infinite;
+}
+
+.ball {
+	display: inline-block;
+	background-color: #2d2d2d;
+	width: 25px;
+	height: 25px;
+	border-radius: 50%;
+	margin: 0px 60px;
+	animation-name: loader;
+	animation-duration: 0.8s;
+	animation-iteration-count: infinite;
+}
+
+/*#second {
+	animation-delay: 0.3s;
+}
+
+#third {
+	animation-delay: 0.6s;
+}*/
+
+@keyframes animacia2 {
+	0% {;
+		color: gold;
+		font-size: 10px;
+	}
+	20% {;
+		color: red;
+	}
+	40% {;
+		color: #2d2d2d;
+	}
+	50% {
+		font-size: 40px;
+	}
+	60% {;
+		color: salmon;
+	}
+	80% {;
+		color: #000000;
+	}
+
+	100% {
+		color: pink;
+		font-size: 10px;
+	}
+}
+
+@keyframes move {
+	0% {
+		top: 0;
+		left: -;
+	}
+	25% {
+		top: 25px;
+		left: 35px;
+	}
+	50% {
+		top: 50px;
+		left: 50px;
+	}
+	75% {
+		top: 75px;
+		left: 30px;
+	}
+	100% {
+		top: 60px;
+		left: 40px;
+	}
+}
+
+@keyframes loader {
+	0% {
+		transform: translateY(0px);
+	}
+	50% {
+		transform: translateY(20px);
+	}
+	100% {
+		transform: translateY(0px);
+	}
+}
